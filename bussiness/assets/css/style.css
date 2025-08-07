@@ -1,0 +1,607 @@
+:root {
+  --padding: 2rem;
+  --paddingsm: 1rem;
+  --paddingbg: 3rem
+}
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+/* -----------------------------------------------navabar--------------------------------------------------------- */
+nav {
+  height: auto;
+  flex-basis: auto;
+  padding: var(--paddingsm);
+  box-sizing: border-box;
+}
+
+.logo {
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: 700;
+  font-style: italic;
+  font-size: 2rem;
+
+}
+
+/* ---------------------section1-------------------------- */
+
+.img {
+  flex-basis: 100%;
+  height: auto;
+  background-image: url(../media/Museum-of-Future-Exterior-3.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: end;
+  padding: var(--padding);
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+.text {
+  flex-basis: 17%;
+  height: auto;
+  font-size: 1.16rem;
+  padding: var(--padding);
+  box-sizing: border-box;
+  color: white;
+  background-color: red;
+  justify-content: end;
+  border-radius: 25px;
+}
+
+.help {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+button {
+  padding: 1rem;
+  border-radius: 50px;
+}
+
+
+.p {
+  height: auto;
+  flex-basis: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-evenly;
+  padding-top: 1rem;
+}
+
+
+.kid {
+  height: auto;
+  flex-basis: 28%;
+  background-color: white;
+  padding: var(--paddingsm);
+  border-radius: 25px;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+/* ----------------section responsiveness------------------------- */
+
+@media(max-width:768px) {
+  .img {
+    flex-direction: row;
+  }
+
+  .text {
+    flex-direction: column;
+  }
+
+  .p {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: auto;
+  }
+}
+
+
+/* section2 */
+
+
+
+.choose {
+  height: auto;
+  width: 100%;
+  display: flex;
+  /* margin: auto; */
+}
+
+.us {
+  font-size: 1.6rem;
+  padding: 1rem;
+}
+
+.chooseleft {
+  height: auto;
+  flex-basis: 80%;
+  padding: 3rem;
+  box-sizing: border-box;
+  justify-content: space-evenly;
+}
+
+.chooseright {
+  height: auto;
+  flex-basis: 50%;
+  gap: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 3rem;
+}
+
+.choosea {
+  height: 30vh;
+  flex-basis: 60%;
+  background-image: url(../media/coffee\ person.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.chooseb {
+  height: 30vh;
+  flex-basis: 60%;
+  background-image: url(../media/person\ shaking\ hand.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+
+
+
+@media(max-width:768px) {
+  .choose {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .chooseleft {
+    flex-direction: row;
+  }
+
+  .chooseright {
+    height: 30vh;
+    width: 100%;
+    margin: auto;
+  }
+
+}
+
+
+
+
+/* section3 */
+.fourimg {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  height: auto;
+  width: 100%;
+  background-color: burlywood;
+
+
+}
+
+.aligna {
+  height: 50vh;
+  flex-basis: 25%;
+  background-image: url(../media/girl\ shaking.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.alignb {
+  height: 50vh;
+  flex-basis: 25%;
+  background-image: url(../media/hand\ on\ laptop.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.alignc {
+  height: 50vh;
+  flex-basis: 25%;
+  background-image: url(../media/girl\ on\ sector.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.alignd {
+  height: 50vh;
+  flex-basis: 25%;
+  background-image: url(../media/laptop.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+
+.circle {
+  height: 24vh;
+  flex-basis: 12%;
+  background-image: url(../media/girl\ on\ sector.webp);
+  border-radius: 50%;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+
+
+
+@media(max-width:768px) {
+  .fourimg {
+    height: 180vh;
+    width: 100%;
+    flex-direction: column;
+    margin: auto;
+  }
+
+  .circle {
+    align-items: end;
+  }
+}
+
+
+
+
+
+
+
+
+/* section4 */
+
+.l {
+  height: auto;
+  flex-basis: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+
+.mid {
+  height: auto;
+  flex-basis: 50%;
+  align-items: center;
+  text-align: center;
+}
+
+
+
+
+
+
+
+
+.midd {
+  height: auto;
+  flex-basis: 100%;
+  padding: var(--padding);
+  box-sizing: border-box;
+}
+
+.hj {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+.jh {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+.ppic {
+  height: auto;
+  flex-basis: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+}
+
+.ia {
+  height: 33vh;
+  flex-basis: 28%;
+  background-image: url(../media/laptop.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.ib {
+  height: 33vh;
+  flex-basis: 28%;
+  background-image: url(../media/hand\ on\ laptop.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.ic {
+  height: 33vh;
+  flex-basis: 28%;
+  background-image: url(../media/pic\ under\ legs.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.k {
+  height: auto;
+  flex-basis: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  padding: var(--padding);
+  box-sizing: border-box;
+}
+
+.kkk {
+  background-color: rgb(240, 255, 255);
+}
+
+h4 {
+  color: red;
+}
+
+.two {
+  padding: var(--padding);
+  box-sizing: border-box;
+  height: auto;
+  flex-basis: 100%;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.rightt {
+  height: auto;
+  flex-basis: 33%;
+  padding: var(--paddingbg);
+}
+
+.q {
+  background-color: red;
+  color: white;
+  padding: var(--paddingsm);
+  border-radius: 50px;
+}
+
+.leftt {
+  height: 60vh;
+  flex-basis: 50%;
+  background-image: url(../media/all\ shaking\ hands.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.start {
+  height: auto;
+  flex-basis: 100%;
+  background-image: url(../media/360_F_142409032_9hWQgRmY79rU8i962RFrDXWmvykeUYnT.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.aa {
+  color: white;
+  text-align: center;
+  padding: var(--paddingbg);
+  line-height: 40px;
+}
+
+
+
+
+
+@media(max-width:768px) {
+  .leftt {
+    height: 80vh;
+    width: 100%;
+    flex-direction: row;
+    margin: auto;
+  }
+  .aa{
+        flex-direction: row;
+  }
+}
+
+.t {
+  background-color: red;
+  color: white;
+  padding: var(--paddingsm);
+  border-radius: 50px;
+}
+
+
+
+.kid8 {
+  height: auto;
+  flex-basis: 100%;
+  background-color: white;
+  padding: var(--paddingbg);
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.back1 {
+  flex-basis: 90%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.picture1 {
+  height: auto;
+  flex-basis: 33%;
+  background-image: url(../media/1.jpg);
+  background-repeat: repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.picture2 {
+  height: auto;
+  flex-basis: 33%;
+  background-image: url(../media/2.jpg);
+  background-repeat: repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.picture3 {
+  height: 38vh;
+  flex-basis: 33%;
+  background-image: url(../media/3.jpg);
+  background-repeat: repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.picture4 {
+  height: 38vh;
+  flex-basis: 33%;
+  background-image: url(../media/4.jpg);
+  background-repeat: repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.picture5 {
+  height: 38vh;
+  flex-basis: 33%;
+  background-image: url(../media/5.jpg);
+  background-repeat: repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.picture6 {
+  height: 38vh;
+  flex-basis: 33%;
+  background-image: url(../media/6.png);
+  background-repeat: repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.picture7 {
+  height: 38vh;
+  flex-basis: 33%;
+  background-image: url(../media/7.webp);
+  background-repeat: repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.picture8 {
+  height: 38vh;
+  flex-basis: 33%;
+  background-image: url(../media/8.jpg);
+  background-repeat: repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.picture9 {
+  height: 38vh;
+  flex-basis: 33%;
+  background-image: url(../media/9.jpg);
+  background-repeat: repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.footer {
+  height: auto;
+  flex-basis: 100%;
+}
+
+.firstend {
+  height: auto;
+  flex-basis: 100%;
+  color: white;
+  background-color: red;
+  padding: var(--padding);
+  box-sizing: border-box;
+  line-height: 55px;
+}
+
+.DIV {
+  text-align: center;
+  line-height: 60px;
+  padding: var(--paddingbg);
+  align-items: center;
+}
+
+.end {
+  background-color: darkslateblue;
+}
+
+i {
+  font-size: 3rem;
+  margin: var(--padding);
+}
+
+.imgss {
+  font-size: 4rem;
+  display: flex;
+  flex-wrap: wrap;
+  text-align: center;
+  justify-content: center;
+}
+
+.mmmm {
+  font-size: 4rem;
+  display: flex;
+  flex-wrap: wrap;
+  text-align: center;
+  justify-content: center;
+}
+.a7{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  justify-content: space-evenly;
+}
+
+.backgroundpic {
+  padding: var(--paddingsm);
+}
+@media(max-width:768px){
+  .footer{
+    height: 30vh;
+    width: 100%;
+
+  }
+}
